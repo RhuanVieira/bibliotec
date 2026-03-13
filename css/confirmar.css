@@ -1,0 +1,47 @@
+  /* mantém seu CSS */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: "Poppins", sans-serif; }
+        body { background: #f6f9fb; }
+
+        header { 
+            width: 100%; 
+            background: white; 
+            border-bottom: 3px solid #00d6c9; 
+            display: flex; 
+            align-items: center; 
+            padding: 15px 40px; 
+            justify-content: space-between; 
+        }
+
+        .logo-icon{ width:70px; }
+
+        .overlay { position:fixed; top:0; left:0; width:100%; height:100%; background: rgba(0,0,0,0.5); opacity:0; visibility:hidden; transition:.3s; }
+        .overlay.visible { opacity:1; visibility:visible; }
+
+        #sidebar { position:fixed; top:0; right:0; width:300px; height:100%; background:#f6f9fb; transform:translateX(100%); transition:.3s; }
+        #sidebar.open { transform:translateX(0); }
+
+        #confirmation-screen {
+            background: #fff;
+            color:ccc; text-align:center;
+            padding:80px 10%; padding-bottom:0;
+            min-height:calc(100vh - 80px);
+        }
+
+        .confirmation-box { max-width:100%; margin-bottom:200px; }
+        .confirm-btn {
+            background-color: transparent;
+            padding:15px 40px; color:white;
+            border:  solid 1px #00d6c9 ;
+            color: #00d6c9;
+            font-size:18px; border-radius:6px;  cursor:pointer;
+            margin-top:20px;
+        }
+
+        .related-book{
+margin-top: 20px;
+        }
+
+        .related-book img{
+            width: 170px;
+            border-radius: 4px;
+        }

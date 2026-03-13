@@ -1,0 +1,58 @@
+* { margin:0; padding:0; box-sizing:border-box; font-family:"Poppins", sans-serif; }
+        body { background:#f6f9fb; }
+
+        header {
+            width:100%; background:white;
+            padding:15px 40px;
+            display:flex; justify-content:space-between; align-items:center;
+            border-bottom:3px solid #00d6c9;
+        }
+
+        .logo-icon { width:70px; }
+
+        #final-confirmation-screen {
+            background:linear-gradient(to bottom, #4a7efc, #00d6c9);
+            color:white;
+    
+            text-align:center;
+            padding:100px 10%;
+            min-height:calc(120vh - 90px);
+            display:flex; flex-direction:column; align-items:center;
+        }
+
+        .confirmation-text-box h1 {
+            font-size:40px; margin-bottom:40px;
+        }
+
+        .book-box {
+            margin-top:30px;
+            background:rgba(255,255,255,0.15);
+            padding:25px;
+            border-radius:14px;
+            display:flex;
+            flex-direction:column;
+            align-items:center;
+            backdrop-filter:blur(6px);
+        }
+
+        .book-box img {
+            width:170px; height:240px; object-fit:cover;
+            border-radius:10px; margin-bottom:10px;
+        }
+
+        .btn-voltar {
+            position: relative;
+            top: 20px;
+            padding:12px 30px;
+            font-size:18px;
+            background:white;
+            color:#4a7efc;
+            border:none;
+            border-radius:8px;
+            cursor:pointer;
+            font-weight:600;
+            text-decoration:none;
+        }
+        .btn-voltar:hover {
+            background:#e3e3e3;
+        }

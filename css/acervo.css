@@ -1,0 +1,46 @@
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: "Poppins", sans-serif; }
+        body { background: #f6f9fb; }
+        header { width: 100%; background: white; border-bottom: 3px solid #00d6c9; display: flex; align-items: center; padding: 15px 40px; justify-content: space-between;   }
+        .logo { display:flex; align-items:center; gap:8px; font-size:22px; font-weight:600; color:#4a7efc; }
+        .toggle { font-size: 25px; cursor:pointer; }
+
+        /* sidebar */
+        .overlay { position:fixed; top:0; left:0; width:100%; height:100%; background: rgba(0,0,0,0.5); opacity:0; visibility:hidden; transition: .3s; }
+        .overlay.visible { opacity:1; visibility:visible; }
+
+        #sidebar { position: fixed; top: 0; right: 0; width: 300px; height: 100%; background: #f6f9fb; transform: translateX(100%); transition: .3s; padding-top:0; }
+        #sidebar.open { transform: translateX(0); }
+
+        .sidebar-header { background-color:#4a7efc; color:white; padding:20px; display:flex; align-items:center; gap:15px; }
+        .close-icon { cursor:pointer; font-size:24px; position:absolute; right:15px; }
+
+        #sidebar a { padding:20px; display:block; text-decoration:none; color:#333; font-size:16px; }
+        #sidebar a:hover { background:#e9eef1; }
+
+        /* livros */
+        .books-related-section { padding:50px 10%; }
+        .related-title { font-size:32px; color:#4a7efc; margin-bottom:30px; }
+       .related-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+    gap: 35px;
+}
+
+        .related-book {
+    width: 100%;
+    height: 220px;
+    border-radius: 3px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    margin-bottom: 8px;
+    background: #fff;
+}
+
+.related-book img {
+  
+    height: 100%;
+    object-fit: cover;
+}
+
+        .related-book-info h4 { font-size:14px; color:#4a7efc; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+        .related-book-info p { font-size:12px; color:#666; }

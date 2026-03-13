@@ -1,0 +1,249 @@
+ * { margin: 0; padding: 0; box-sizing: border-box; font-family: "Poppins", sans-serif; }
+        body { background: #f6f9fb; }
+
+        .figtree-<uniquifier> {
+  font-family: "Figtree", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+        
+        /* --- HEADER --- */
+        header { 
+            width: 100%; background: white; border-bottom: 3px solid #00d6c9; display: flex; 
+            align-items: center; padding: 15px 40px; justify-content: space-between; 
+            top: 0; left: 0; position: relative; /* Adicionado para contexto */
+            z-index: 100; /* Garante que o header e o botão de menu estejam sempre por cima do hero */
+        }
+        .logo { display:flex; align-items:center; gap:8px; font-size:22px; font-weight:600; color:#4a7efc; }
+        .logo-icon{ width:70px; }
+        nav ul { list-style:none; display:flex; gap:100px; }
+        nav a { text-decoration:none; color:#333; font-size:16px; transition:.2s; }
+        nav a:hover { color:#4a7efc; }
+        
+        /* Estilo do botão contêiner */
+        header button {
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 0;
+            margin: 0;
+            line-height: 1; /* Alinhamento do ícone */
+        }
+
+        /* Estilo para o ícone Font Awesome */
+        .toggle { 
+            font-size: 25px; 
+            color: #333; 
+            display:block; 
+        }
+
+        /* --- SIDEBAR E OVERLAY --- */
+        
+        .overlay { 
+            position:fixed; top:0; left:0; width:100%; height:100%; background: rgba(0,0,0,0.5); 
+            z-index: 999; /* Z-Index alto, mas abaixo da sidebar */
+            opacity:0; 
+            visibility:hidden; /* ESCONDIDO */
+            transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out; 
+        }
+        .overlay.visible { opacity:1; visibility:visible; } /* MOSTRADO */
+        
+        #sidebar { 
+            position: fixed; top: 0; right: 0; width: 300px; height: 100%; background: #f6f9fb; 
+            z-index: 1000; /* Z-Index mais alto */
+            box-shadow: -2px 0 5px rgba(0,0,0,0.2); 
+            display:flex; flex-direction:column; padding-top:0; 
+            /* Posição inicial: fora da tela */
+            transform: translateX(100%); 
+            transition: transform 0.3s ease-in-out; 
+        }
+        #sidebar.open { transform: translateX(0); } /* Posição final: na tela */
+        
+        .sidebar-header { 
+            background-color:#4a7efc; color:white; padding:20px 25px; display:flex; 
+            align-items:center; gap:15px; font-size:18px; font-weight:600; 
+            justify-content:flex-start; position:relative; 
+        }
+        .sidebar-header i.fa-home { font-size: 24px; }
+        
+        .close-icon { 
+            position:absolute; top:12px; right:12px; cursor:pointer; font-size:20px; 
+            color:white; display:block; 
+        }
+        #sidebar a { padding:20px 25px; text-decoration:none; color:#333; font-size:16px; transition: background 0.2s; font-weight:500; }
+        #sidebar a:hover { background-color:#e9eef1; color:#4a7efc; }
+        
+        /* --- HERO & BOOKS (Sem Alterações) --- */
+        
+.hero{
+    display: flex;
+    align-items: center;
+    justify-items: center;
+    margin-top: 50px;
+}
+
+/* Seu estilo original para .hero h1 (mantido e focado) */
+.hero-text h1 {
+    /* Removido text-justify: center; pois não é uma propriedade CSS válida para esse uso. */
+    text-align: center;
+    width: 100%;
+    font-size: 20px; /* Mantendo o tamanho grande */
+    line-height: 54px; 
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+/* Adicione estas classes ao seu arquivo CSS */
+
+/* Container que define a área visível do texto rotativo */
+/* Adicione estas classes ao seu arquivo CSS */
+
+/* Container que define a área visível do texto rotativo */
+.text-rotator {
+    display: inline-block; 
+    position: relative;
+    /* Define uma altura fixa para evitar que o layout 'pule' ao trocar o texto */
+    height: 60px; /* Ajuste se o seu h1 for maior/menor */
+    overflow: hidden; 
+    text-align: center;
+    width: 100%; /* Garante que o container ocupe a largura total do h1 */
+}
+
+/* Estilo para cada frase individual */
+.text-rotator span {
+    position: absolute;
+    top: 0;
+    left: 50%; /* Centraliza o texto horizontalmente */
+    
+    /* Posição inicial: move o texto 100% para baixo do container e fora da tela */
+    transform: translateX(-50%) translateY(100%); 
+    opacity: 0;
+    
+    /* Transição suave */
+    transition: transform 0.5s ease-in-out, opacity 0.5s ease-in-out;
+    white-space: nowrap; /* Evita que o texto quebre linhas */
+    text-transform: uppercase;
+    /* Estilos de fonte do seu H1 para as frases */
+    font-family: "Figtree", sans-serif;
+    color: #4a7efc; 
+    font-size: 30px; /* Ajuste conforme seu h1 principal */
+    font-weight: 800; /* Ajuste conforme seu h1 principal */
+}
+
+/* Classe para a frase ativa (visível) */
+.text-rotator span.active {
+    /* Posição final: centralizado e visível */
+    transform: translateX(-50%) translateY(0); 
+    opacity: 1;
+}
+
+/* Se você usar a classe .highlight, certifique-se de que ela está aplicada às frases */
+.highlight { 
+    background: linear-gradient(to right, #4a7efc, #00d6c9); 
+    -webkit-background-clip: text; 
+    -webkit-text-fill-color: transparent; 
+}
+
+
+
+.related-book-container{
+    margin-top: 90px;
+}
+
+.search-container {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    background: #ffffff;
+    border-radius: 50px;
+    padding: 6px;
+    width: 100%;
+    max-width: 520px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.027);
+}
+
+.search-box input {
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 14px 20px;
+    font-size: 16px;
+    border-radius: 50px;
+    font-family: 'Inter', sans-serif;
+}
+
+.search-box button {
+    background: linear-gradient(135deg, #4f8cff, #00c2ff);
+    border: none;
+    color: #fff;
+    padding: 14px 22px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.search-box button:hover {
+    transform: scale(1.01);
+    
+}
+
+.suggestions-box {
+    max-width: 320px;
+    left: 38%;
+    margin-top: 30px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    overflow: hidden;
+    display: none;
+    position:absolute;
+    z-index: 1000;
+}
+
+.suggestion-item {
+    display: flex;
+    gap: 12px;
+    padding: 12px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.suggestion-item:hover {
+    background: #f2f4f7;
+}
+
+.suggestion-item img {
+    width: 45px;
+    height: 65px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.suggestion-info h4 {
+    font-size: 14px;
+    margin: 0;
+}
+
+.suggestion-info p {
+    font-size: 12px;
+    color: #666;
+    margin: 0;
+}
+.pesquisa{
+    justify-content: center;
+}
+
+
+        /* Media Queries para ocultar o menu horizontal */
+        @media(max-width:900px) { nav ul { display:none; } }
+        @media(min-width:901px) { nav ul { display:none !important; } }
